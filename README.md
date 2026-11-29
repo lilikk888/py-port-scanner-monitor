@@ -18,7 +18,8 @@
 
 
 ### 2. 多线程扫描与实时监控看板
-![Uploading 231c7072-6106-467b-9ca2-edcfc223e259.webp…]()
+<img width="1344" height="756" alt="231c7072-6106-467b-9ca2-edcfc223e259" src="https://github.com/user-attachments/assets/99cbacc4-3cb8-4761-acb0-3848219024c9" />
+
 
 
 ## 🚀 运行环境与启动
