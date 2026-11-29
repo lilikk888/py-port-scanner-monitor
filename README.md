@@ -14,10 +14,12 @@
 ## 📸 运行效果展示
 
 ### 1. 登录与注册界面
-（把这行字删掉，直接把登录截图拖到这里）
+<img width="1152" height="864" alt="f3c5c189-c87d-4a3b-98ab-76efec553067" src="https://github.com/user-attachments/assets/6fb1bffe-0b65-4ddc-8245-6962a42c0f87" />
+
 
 ### 2. 多线程扫描与实时监控看板
-（把这行字删掉，直接把主界面截图拖到这里）
+![Uploading 231c7072-6106-467b-9ca2-edcfc223e259.webp…]()
+
 
 ## 🚀 运行环境与启动
 
